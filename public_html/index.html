@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Calcudo - Simple cashier for Pi merchants</title>
+<meta name="description" content="A simple cashier and sales book for small shops that accept Pi.">
+<meta name="theme-color" content="#0C172B">
+<link rel="icon" href="favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="logo.svg?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=3">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=3">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
+<link rel="manifest" href="manifest.json?v=3">
+<script>try{var mt=localStorage.getItem('mdn:theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=mt;}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=32">
+<script src="https://sdk.minepi.com/pi-sdk.js"></script>
+</head>
+<body>
+<header><button class="brand" id="homeB" aria-label="Home"><img src="logo.svg?v=3" alt=""><b>Calcudo</b></button><div class="hd-r"><span id="who"></span><button class="hb" id="langB" translate="no" aria-label="Language">EN</button><button class="hb" id="themeB" aria-label="Dark mode"></button></div></header>
+<main id="view"></main>
+<nav id="tabs" hidden>
+<button data-t="cashier">Cashier</button><button data-t="products">Products</button><button data-t="report">Report</button><button data-t="more">More</button>
+</nav>
+<div id="toast"></div>
+<script src="qr.js?v=1"></script>
+<script>(function(){var L=["id","vi","fil","th","ko","zh","zht","hi","ur","tr","fr","es","pt","ru","ar"],l=null;try{l=localStorage.getItem("mdn:lang");}catch(e){}if(!l){var n=(navigator.language||"en").toLowerCase(),p=n.slice(0,2);l=(n.indexOf("fil")===0||p==="tl")?"fil":(p==="zh"&&/(hant|tw|hk|mo)/.test(n))?"zht":p;}if(L.indexOf(l)>=0){document.documentElement.lang=l==="zht"?"zh-TW":l;if(l==="ar"||l==="ur")document.documentElement.dir="rtl";document.write('<script src="i18n-'+l+'.js?v=22"><\/script>');}})();</script>
+<script src="app.js?v=39"></script>
+</body>
+</html>

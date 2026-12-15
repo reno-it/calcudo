@@ -1,0 +1,38 @@
+{
+ "name": "Calcudo",
+ "short_name": "Calcudo",
+ "description": "A simple cashier and sales book for small shops that accept Pi.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0C172B",
+ "theme_color": "#0C172B",
+ "lang": "en",
+ "icons": [
+  {
+   "src": "android-chrome-192x192.png?v=3",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "android-chrome-512x512.png?v=3",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "maskable-icon-512x512.png?v=3",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "logo.svg?v=3",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
